@@ -11,7 +11,9 @@ While this is the first milestone, this is probably also the largest.
 1. Matlab
 2. Numpy
 
-### Data Injection
+### Environment Data Injection
 1. IMU
 2. GPS
 3. Motors
+
+### Control Inputs
