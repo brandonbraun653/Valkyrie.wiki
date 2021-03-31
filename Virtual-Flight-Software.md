@@ -1,5 +1,5 @@
 ## Milestone 1: Virtual Flight Software
-While this is the first milestone, this is probably also the largest.
+While this is the first milestone, this is probably also the largest. The goal is to get standing on our own two legs with the software such that a basic control system can be run across the flight code and the simulator environment. It will require a smart architecture to allow the same core flight software to run on both the PC and the embedded platform in the same way. Once this goal of getting these two environments exchanging data in a meaningful way has been achieved, the next milestone can begin planning. 
 
 
 ## Core Simulation Features
