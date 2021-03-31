@@ -26,7 +26,8 @@ The physics model will be used to generate a virtual quadrotor such that softwar
 While a big question in simulation is how to accurately model the environment, another big question is how to pipe all the data around in a generic way such that the transition from "works on my PC" to "works on the hardware" is as seamless as possible? As it is with most things in software engineering, my approach is to introduce a layer of abstraction. Each primary IO path will have a dedicated resource for transmitting and receiving data. At the moment, the idea is to route this through ZeroMQ on the PC and then through standard hardware drivers in the embedded environment. The API will be written with a data first focus rather than how it actually is acquired in the real world. This should lead to software that asks the question "may I have the latest IMU readings in this structure please" instead of "ask SPI driver #2 to format a command to the MPU9060 with data format X". While nice to have that level of commonality between the sim/embedded software, that's just noise at that point.
 
 #### Related Issues
-[#1](https://github.com/brandonbraun653/Valkyrie/issues/1)
+[#1 - Create/Integrate System Data Repository](https://github.com/brandonbraun653/Valkyrie/issues/1)
+[#2 - Create Abstract HW Driver Interface](https://github.com/brandonbraun653/Valkyrie/issues/2)
 
 ### Real-Time Execution
 One issue I have a feeling will come up is the issue of time. Most control systems will change their behavior based on the range of time over which they are applied. There needs to be some way to sync the simulation with the execution of the control system. A non-linear control algorithm make work great at fast speeds in the PC, but perhaps the hardware can't keep up and the approach breaks apart in the real world. 
